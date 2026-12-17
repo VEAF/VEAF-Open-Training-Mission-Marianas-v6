@@ -132,7 +132,6 @@ modules:
     airbase_occupation_radius: 2000  # metres a captured or neutral field probes for ground units
     airbase_logistics_tick: 30       # seconds between two evaluations of every airfield
   CSAR: true
-  AIEN: true
   SKYNET:
     enabled: true
     spotter_network: true      # les unités au sol voient les avions et relaient le contact
