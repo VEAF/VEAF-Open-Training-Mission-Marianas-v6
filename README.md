@@ -288,10 +288,10 @@ Défense permanente des deux camps : courte et moyenne portée sur chaque base a
 |---|---|---|---|
 | Radio 1 (UHF) | `1` | Magic 1 AWACS ouest | `282.0` |
 | Radio 1 (UHF) | `2` | Overlord 1 AWACS est | `283.0` |
-| Radio 1 (UHF) | `3` | Texaco 1/BS/50Y | `290.0` |
-| Radio 1 (UHF) | `4` | Arco 1/BM/51Y | `291.0` |
-| Radio 1 (UHF) | `5` | Texaco 2/BS/52Y | `292.0` |
-| Radio 1 (UHF) | `6` | Arco 2/BM/53Y | `293.0` |
+| Radio 1 (UHF) | `3` | Texaco 1 / perche / 50Y | `290.0` |
+| Radio 1 (UHF) | `4` | Arco 1 / panier / 51Y | `291.0` |
+| Radio 1 (UHF) | `5` | Texaco 2 / perche / 52Y | `292.0` |
+| Radio 1 (UHF) | `6` | Arco 2 / panier / 53Y | `293.0` |
 | Radio 1 (UHF) | `7` | Shell 5 S-3B/55Y | `295.0` |
 | Radio 1 (UHF) | `8` | Shell 6 S-3B/56Y | `296.0` |
 | Radio 1 (UHF) | `9` | Stennis/74X/ICLS11 | `305.0` |
