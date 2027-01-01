@@ -21475,7 +21475,7 @@ METAR : ${METAR}",
 				}, -- end of ["color"]
 				["hidden"] = false,
 				["properties"] = {},
-				["radius"] = 2500,
+				["radius"] = 4800,
 				["x"] = -18500,
 				["y"] = -4000,
 			}, -- end of [3]
