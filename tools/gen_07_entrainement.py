@@ -59,7 +59,7 @@ ZONES = [
      "Champ de tir hélicoptères de Talofofo : de l'artillerie antiaérienne légère (ZU-23, parfois un Shilka) "
      "et une défense courte portée à guidage infrarouge (un SA-13 et une équipe de lance-missiles portatifs "
      "SA-18) en plus des cibles du niveau facile."),
-    ("combatZone_Talofofo_Hard", H, 2500, "H3 Hélico Talofofo — difficile", "Entraînement hélicoptères",
+    ("combatZone_Talofofo_Hard", H, 4800, "H3 Hélico Talofofo — difficile", "Entraînement hélicoptères",
      "combatZone_Talofofo_Medium",
      [],  # lot 07e : les lanceurs radar H4 sont posés par gen_07e_difficile_radar.py
      "Champ de tir hélicoptères de Talofofo, avec une défense courte portée à guidage radar en plus du niveau "
